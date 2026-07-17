@@ -1,6 +1,32 @@
-Console.WriteLine("Hello Salman");
-Console.WriteLine("How are you Brother?");
-String Friend1 = "Fayaz Khan";
-String Friend2 = "Fawad Hassan";
-Console.Write("My Friends are " + Friend1 + " and " + Friend2 + " .....\n");
-Console.WriteLine($"My friends are {Friend1} and {Friend2} ... ");
+// Console.WriteLine("Hello Salman");
+// Console.WriteLine("How are you Brother?");
+// String Friend1 = "Fayaz Khan";
+// String Friend2 = "Fawad Hassan";
+// Console.WriteLine("My Friends are " + Friend1 + " and " + Friend2 + " .....");
+// Console.WriteLine($"My friends are {Friend1} and {Friend2} ... ");
+// Console.WriteLine(17.89342398m);
+// Console.WriteLine("2343");
+// Console.WriteLine(1232);
+// Console.WriteLine(true);
+// Console.WriteLine("true");
+
+
+// String Firstname;
+// Firstname = "ALI";
+// Console.WriteLine(Firstname);
+// Firstname = "Fawad";
+// Console.WriteLine(Firstname);
+// Firstname = "Hassan";
+// Console.WriteLine(Firstname);
+// Firstname = "Fayaz";
+// Console.WriteLine(Firstname);
+// Firstname = "Usama";
+// Console.WriteLine(Firstname);
+// Firstname = "Ahmed";
+// Console.WriteLine(Firstname);
+
+// Hello, Bob! You have 3 messages in your inbox. The temperature is 34.4 celsius.
+string name = "Bob";
+int num = 3;
+float temperature = 34.4f;
+Console.WriteLine($"Hello, {name}! You have {num} messages in your inbox. The temperature is {temperature} celsius.");
